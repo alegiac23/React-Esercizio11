@@ -45,3 +45,52 @@ export function TodoList() {
     </div>
   );
 }
+
+// Consigli Soluzione
+
+// Visualizzazione degli elementi tramite ul/li.
+// Input e aggiunta di item con bottone.
+// Reset della lista con apposito bottone.
+// Reset dell'input dopo aggiunta.
+// Rimozione di elementi tramite bottone dedicato.
+
+// import React, { useState, ChangeEvent, FC } from "react";
+
+// export const TodoList: FC = () => {
+//   const [items, setItems] = useState<string[]>([]);
+//   const [inputValue, setInputValue] = useState<string>("");
+
+//   function handleClick(): void {
+//     if (!inputValue.trim()) return;
+//     setItems([...items, inputValue]);
+//     setInputValue("");
+//   }
+
+//   function handleReset(): void {
+//     setItems([]);
+//   }
+
+//   function handleRemove(indexToRemove: number): void {
+//     setItems(items.filter((_, index) => index !== indexToRemove));
+//   }
+
+//   function handleInputChange(e: ChangeEvent<HTMLInputElement>): void {
+//     setInputValue(e.target.value);
+//   }
+
+//   return (
+//     <div>
+//       <input type="text" value={inputValue} onChange={handleInputChange} />
+//       <button onClick={handleClick}>Aggiungi</button>
+//       <button onClick={handleReset}>Reset</button>
+//       <ul>
+//         {items.map((item, index) => (
+//           <li key={index}>
+//             {item}
+//             <button onClick={() => handleRemove(index)}>Remove</button>
+//           </li>
+//         ))}
+//       </ul>
+//     </div>
+//   );
+// };
